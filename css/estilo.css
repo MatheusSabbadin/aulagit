@@ -1,0 +1,53 @@
+a{
+    text-decoration: none;
+    transition: 1s;
+}
+.secundary-color{
+    color: #555;
+}
+.center-image{
+    background-size: cover;
+    background-position: center;
+}
+.btn{
+    text-decoration: none;
+    background-color: #25282e;
+    color: #fff;
+    padding: 7px 18px;
+    border-radius: 0;
+}
+.btn-hover{
+    background-color: #333;
+    color: #fff;
+}
+
+#header{
+    text-align: center; /* alinha o texto no centro */
+    padding: 20px; /* espaçamento interno de 20px */
+    border-bottom: 1px solid rgb(126, 126, 126); /* adiciona uma linha na parte inferior */
+    background-color: rgba(0, 0, 255, 0.74);
+    color: white;
+}
+#logo-container{
+    display: flex; /* ativa o modelo de layout flexível */
+    justify-content: center; /* centraliza horizontalmente os elementos do container */
+}
+#logo{
+    width: 55px; /* define a largura do logo */
+    height: 55px; /* define a altura do logo */
+    margin-right: 15px; /* margem direita de 15px para o logo */
+}
+#header p{
+    margin-bottom: 0; /* remove a margem inferior do parágrafo que está dentro do header */
+}
+h1{
+    text-align: center;
+}
+
+.main-image{
+    height: 200px;
+    width: 700px;
+    background-image: url('../img/what-is-a-motherboard.jpg');
+    margin-bottom: 30px;
+    margin-left: 280px;
+}
